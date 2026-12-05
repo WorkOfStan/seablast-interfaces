@@ -5,5 +5,8 @@
 #disable local Composer cache
 /.composer-cache/
 
+#disable private local files
+*.local.*
+
 #disable IDE files
 /nbproject/

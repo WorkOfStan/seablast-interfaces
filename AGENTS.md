@@ -1,4 +1,4 @@
-# AGENTS.md
+# Seablast Interfaces - Maintainer guide
 
 ## Repository Role
 
@@ -17,10 +17,8 @@ This repository is an interface-only PHP library for the [Seablast](https://gith
 - PHP syntax check: `php -l src\IdentityManagerInterface.php`
 - Composer validation on Windows:
   `$env:COMPOSER_CACHE_DIR = "$PWD\.composer-cache"; php "C:\ProgramData\ComposerSetup\bin\composer.phar" validate --strict`
-- PHPStan on Windows must run through Git Bash, not directly from PowerShell:
-  `& "C:\Program Files\Git\bin\bash.exe" -lc "./blast.sh phpstan"`
-- PHPStan cleanup on Windows:
-  `& "C:\Program Files\Git\bin\bash.exe" -lc "./blast.sh phpstan-remove"`
+- Run PHPStan with `php blast.php phpstan`.
+- Remove PHPStan packages with `php blast.php phpstan-remove`.
 - Do not modify Composer itself and do not run `composer self-update`.
 
 ## Files And Folders To Avoid

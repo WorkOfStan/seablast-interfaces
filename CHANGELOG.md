@@ -19,6 +19,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### `Security` in case of vulnerabilities
 
+## [0.1.5] - 2026-12-05
+
+chore: remove blast.sh in favour of blast.php (v0.2.21)
+
 ## [0.1.4] - 2026-10-17
 
 chore: add PHP/8.6-8.7 support
@@ -59,7 +63,8 @@ chore: package limited to the tested PHP versions
 
 - The minimal interface for an IdentityManager.
 
-[Unreleased]: https://github.com/WorkOfStan/seablast-interfaces/compare/v0.1.4...HEAD
+[Unreleased]: https://github.com/WorkOfStan/seablast-interfaces/compare/v0.1.5...HEAD
+[0.1.5]: https://github.com/WorkOfStan/seablast-interfaces/compare/v0.1.4...0.1.5
 [0.1.4]: https://github.com/WorkOfStan/seablast-interfaces/compare/v0.1.3...0.1.4
 [0.1.3]: https://github.com/WorkOfStan/seablast-interfaces/compare/v0.1.2...0.1.3
 [0.1.2]: https://github.com/WorkOfStan/seablast-interfaces/compare/v0.1.1...0.1.2
